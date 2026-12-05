@@ -1,0 +1,32 @@
+name: lop5_ontap_damon_app
+description: Hệ thống ôn tập và đánh giá đa môn lớp 5 (Chân trời sáng tạo) - Web, PWA iOS, Android.
+publish_to: 'none'
+version: 2.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: any
+  riverpod_annotation: any
+  sqflite: any
+  sqflite_common_ffi_web: any
+  path: any
+  file_picker: any
+  syncfusion_flutter_pdf: any
+  flutter_tts: any
+  url_launcher: any
+  intl: any
+  uuid: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+  build_runner: any
+  riverpod_generator: any
+
+flutter:
+  uses-material-design: true

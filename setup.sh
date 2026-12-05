@@ -1,0 +1,10 @@
+#!/bin/bash
+echo "=== 1. Cai dat thu vien Flutter ==="
+flutter pub get
+echo "=== 2. Tao cau hinh nen tang Web va Android ==="
+flutter create --platforms=web,android .
+echo "=== 3. Khoi tao SQLite Web Worker ==="
+dart run sqflite_common_ffi_web:setup
+echo "=== 4. Sinh ma Riverpod Annotation ==="
+dart run build_runner build --delete-conflicting-outputs
+echo "=== HOAN TAT! Chay thu bang lenh: flutter run -d chrome ==="
